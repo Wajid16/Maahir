@@ -47,3 +47,6 @@ build/
 *.swo
 backend/service-account.json
  
+# Build outputs (attach APKs to GitHub Releases instead)
+*.apk
+*_output.txt
