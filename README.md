@@ -86,7 +86,7 @@ flutter pub get
 flutter run
 ```
 
-The app can run in a mock streaming mode that replays the agent pipeline without the backend, which was used for the hackathon demo. Ready-made Android builds are on this repo's Releases page.
+The app can run in a mock streaming mode that replays the agent pipeline without the backend, which was used for the hackathon demo. An Android build (APK) is available on request.
 
 ## Limits of the prototype
 
